@@ -10,10 +10,10 @@
   ▫️ chess & music enthusiast :)
 </p>
 
-<h3>Languages</h3>
+<!-- <h3>Languages</h3>
 <p align="left">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=billyonbilly-ai&layout=compact&theme=transparent" height="150" />
-</p>
+</p> -->
 
 <h3>Contact me</h3>
 <p>
